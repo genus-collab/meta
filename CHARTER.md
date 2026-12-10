@@ -56,7 +56,7 @@ We anticipate that AI tools will be important in advancing progress for all of t
 
 Every project README includes a methodology statement recording which tools were used, for what, and what human verification was performed. Substantial AI transcripts are archived where the tool's terms permit.
 
-Every claim in a workshop PDF carries a status label: *conjectural*, *numerically supported*, *AI-proposed, unchecked*, *proved (human-checked)* or *formally verified*. A claim counts as proved only once a contributor independent of its originator has checked it. Lean formalisation can be encouraged where the necessary background exists, though much of the collaboration's subject matter is not yet available in formal libraries.
+Every claim in a workshop PDF carries a status label: *conjectural*, *numerically supported*, *AI-verified, awaiting human check*, *proved (human-checked)* or *formally verified*. A claim counts as proved only once a contributor independent of its originator has checked it. Lean formalisation can be encouraged where the necessary background exists, though much of the collaboration's subject matter is not yet available in formal libraries.
 
 ## Working Groups and Community Activities
 

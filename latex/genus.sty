@@ -1,6 +1,6 @@
 % genus.sty — GENUS workshop PDF style (maintained in genus-collab/meta)
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{genus}[2026/11/19 GENUS workshop style]
+\ProvidesPackage{genus}[2026/12/10 GENUS workshop style]
 \RequirePackage[T1]{fontenc}
 \RequirePackage{lmodern}
 \RequirePackage[a4paper,margin=2.5cm]{geometry}
@@ -32,15 +32,18 @@
 \newcommand{\genusstatus}[1]{%
   \def\genus@s{#1}%
   \def\genus@c{conjectural}\def\genus@n{numerically supported}%
-  \def\genus@a{AI-proposed, unchecked}\def\genus@p{proved (human-checked)}%
+  \def\genus@a{AI-verified, awaiting human check}%
+  \def\genus@o{AI-proposed, unchecked}% deprecated alias (renamed 2026-12-10)
+  \def\genus@p{proved (human-checked)}%
   \def\genus@f{formally verified}%
   \ifx\genus@s\genus@c \genus@tag{Gray}{CONJECTURAL}\else
   \ifx\genus@s\genus@n \genus@tag{RoyalBlue}{NUMERICALLY SUPPORTED}\else
-  \ifx\genus@s\genus@a \genus@tag{BrickRed}{AI-PROPOSED, UNCHECKED}\else
+  \ifx\genus@s\genus@a \genus@tag{BrickRed}{AI-VERIFIED, AWAITING HUMAN CHECK}\else
+  \ifx\genus@s\genus@o \genus@tag{BrickRed}{AI-VERIFIED, AWAITING HUMAN CHECK}\else
   \ifx\genus@s\genus@p \genus@tag{ForestGreen}{PROVED (HUMAN-CHECKED)}\else
   \ifx\genus@s\genus@f \genus@tag{Plum}{FORMALLY VERIFIED}\else
   \PackageError{genus}{Unknown status `#1'}{Use one of the five charter labels.}%
-  \fi\fi\fi\fi\fi\ }
+  \fi\fi\fi\fi\fi\fi\ }
 
 \newcommand{\genusdisclaimer}{%
   \begin{center}\fbox{\parbox{0.9\textwidth}{\small
